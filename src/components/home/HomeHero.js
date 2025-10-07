@@ -17,7 +17,7 @@ function SimpleSlider() {
   };
   return (
     <div className=" aspect-video  ">
-      <div className="z-10 bg-black/10 absolute  aspect-video w-full " />
+      <div className="z-20 bg-black/10 absolute  aspect-video w-full " />
       <div
         data-aos="fade-down"
         data-aos-duration="1000"
