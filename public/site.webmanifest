@@ -1,0 +1,24 @@
+{
+  "name": "LuxuryLimoLand",
+  "short_name": "LuxuryLimoLand",
+  "description": "Book Luxury Cars Today -> https://www.luxurylimoland.com/",
+  "display": "standalone",
+  "start_url": "/",
+  "theme_color": "#2F4858",
+  "background_color": "#fff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/images/logo.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}

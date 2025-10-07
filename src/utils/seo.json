@@ -1,0 +1,26 @@
+{
+  "title": "LuxuryLimoLand - Best Luxury Car Rentals in Jalandhar",
+  "titleTemplate": "%s - Best Luxury Car Rentals in Jalandhar, Punjab and Nationwide",
+  "description": "Experience the ultimate luxury with LuxuryLimoLand - the best luxury car rental service in Jalandhar, Punjab and across the country. Choose from a range of high-end cars and enjoy a premium driving experience. Book now!",
+  "openGraph": {
+    "title": "Luxury Limo Land - Best Luxury Car Rentals in Jalandhar, Punjab and Nationwide",
+    "description": "Experience the ultimate luxury with LuxuryLimoLand - the best luxury car rental service in Jalandhar, Punjab and across the country. Choose from a range of high-end cars and enjoy a premium driving experience. Book now!",
+    "type": "website",
+    "locale": "en_IE",
+    "url": "https://www.luxurylimoland.com",
+    "site_name": "LuxuryLimoLand",
+    "images": [
+      {
+        "url": "https://www.luxurylimoland.com/images/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "LuxuryLimoLand"
+      }
+    ]
+  },
+  "twitter": {
+    "handle": "@luxurylimoland",
+    "site": "@luxurylimoland",
+    "cardType": "summary_large_image"
+  }
+}
