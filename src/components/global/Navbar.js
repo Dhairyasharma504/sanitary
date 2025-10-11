@@ -53,7 +53,7 @@ function Navbar() {
           {navbarMenu.map((item) => (
             <Link href={item.navLink} key={item.navLink}>
               <span
-                className={`before:transition-all before:duration-300 before:ease-out before:delay-0 relative  capitalize text-lg  mx-4 font-secondary  before:absolute before:-bottom-1 before:h-[2px] hover:border-0 before:w-full  before:bg-yellow-500  ${
+                className={`before:transition-all before:duration-300 before:ease-out before:delay-0 relative  capitalize text-lg  mx-4 font-secondary  before:absolute before:-bottom-1 before:h-[2px] hover:border-0 before:w-full  before:bg-accent  ${
                   router?.pathname === item.navLink
                     ? ''
                     : 'before:scale-x-0 hover:before:scale-x-100'

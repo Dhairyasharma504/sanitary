@@ -1,13 +1,13 @@
-import React from "react";
-import Slider from "react-slick";
-import AOS from "aos";
+import React from 'react';
+import Slider from 'react-slick';
+import AOS from 'aos';
 
 AOS?.init();
 AOS?.refresh();
 
 function SimpleSlider() {
   const settings = {
-    dots: true,
+    dots: false,
     infinite: true,
     slidesToShow: 1,
     slidesToScroll: 1,
@@ -16,7 +16,7 @@ function SimpleSlider() {
     pauseOnHover: true,
   };
   return (
-    <div className=" aspect-video  ">
+    <div className=" aspect-video  bg-brand ">
       <div className="z-10 bg-black/10 absolute  aspect-video w-full " />
       <div
         data-aos="fade-down"
@@ -34,10 +34,10 @@ function SimpleSlider() {
         </div>
       </div>
 
-      <Slider {...settings}>
-        <div className="bg-black  bg-[url(https://webaashi.com/TF/html/aashi-faucets/assets/img/slider/3.jpg)] bg-center bg-no-repeat bg-cover aspect-video  "></div>
-        <div className="bg-red-700 bg-[url(https://webaashi.com/TF/html/aashi-faucets/assets/img/slider/1.jpg)] bg-center bg-no-repeat bg-cover aspect-video  "></div>
-        <div className="bg-black-800 bg-[url(https://webaashi.com/TF/html/aashi-faucets/assets/img/slider/2.jpg)] bg-center bg-no-repeat bg-cover aspect-video  "></div>
+      <Slider className="" {...settings}>
+        <div className="bg-black  bg-[url(https://webaashi.com/TF/html/aashi-faucets/assets/img/slider/3.jpg)] bg-center bg-no-repeat bg-cover aspect-video  " />
+        <div className="bg-red-700 bg-[url(https://webaashi.com/TF/html/aashi-faucets/assets/img/slider/1.jpg)] bg-center bg-no-repeat bg-cover aspect-video  " />
+        <div className="bg-black-800 bg-[url(https://webaashi.com/TF/html/aashi-faucets/assets/img/slider/2.jpg)] bg-center bg-no-repeat bg-cover aspect-video  " />
       </Slider>
     </div>
   );

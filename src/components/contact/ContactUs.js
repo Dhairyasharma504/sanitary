@@ -56,12 +56,12 @@ const SignupSchema = Yup.object().shape({
 
 function ContactUs({ loading, onSubmit }) {
   return (
-    <div className="py-28 bg-gray-100 px-6">
-      <div className="container mx-auto shadow-2xl rounded-3xl  ">
+    <div className="py-28 bg-black px-6">
+      <div className="container mx-auto shadow-2xl rounded-3xl border border-accent  ">
         <div className="md:flex rounded-3xl overflow-hidden">
-          <div className="md:w-6/12 py-6 bg-lightShade ">
+          <div className="md:w-6/12 py-6 bg-brand ">
             <div className="md:p-14 p-4 md:ml-6">
-              <Subtitle>Get in Touch</Subtitle>
+              <Subtitle hasTextWhite>Get in Touch</Subtitle>
               <div className="py-4 ">
                 <Description fontSecondary>
                   Get in touch with us today - Fill out our contact form and
@@ -91,7 +91,7 @@ function ContactUs({ loading, onSubmit }) {
                 {({ errors, touched, isSubmitting }) => (
                   <Form className="space-y-4">
                     <Field
-                      className="border-2 w-full py-2 pl-2"
+                      className="border-2 border-accent  bg-transparent w-full py-2 pl-2"
                       name="fullName"
                       placeholder="Name"
                       type="text"
@@ -102,7 +102,7 @@ function ContactUs({ loading, onSubmit }) {
                       </div>
                     ) : null}
                     <Field
-                      className="border-2 w-full py-2 pl-2"
+                      className="border-2 border-accent  bg-transparent w-full py-2 pl-2"
                       name="email"
                       type="email"
                       placeholder="Email"
@@ -114,7 +114,7 @@ function ContactUs({ loading, onSubmit }) {
                     ) : null}
 
                     <Field
-                      className="border-2 w-full py-2 pl-2"
+                      className="border-2 border-accent  bg-transparent w-full py-2 pl-2"
                       name="telephone"
                       type="tel"
                       placeholder="Phone Number"
@@ -125,9 +125,9 @@ function ContactUs({ loading, onSubmit }) {
                       </div>
                     ) : null}
 
-                    <Field
+                    {/* <Field
                       as="select"
-                      className="border-2 w-full py-2 pl-2"
+                      className="border-2  bg-transparent border-accent w-full py-2 pl-2"
                       name="referenceFrom"
                     >
                       <option value="">How did you find us?</option>
@@ -136,7 +136,7 @@ function ContactUs({ loading, onSubmit }) {
                           {item?.label}
                         </option>
                       ))}
-                    </Field>
+                    </Field> */}
                     {errors.referenceFrom && touched.referenceFrom ? (
                       <div className="text-red-400 italic text-sm">
                         {errors.referenceFrom}
@@ -145,6 +145,7 @@ function ContactUs({ loading, onSubmit }) {
 
                     <Button
                       isFullWidth
+                      isTransparent
                       type="submit"
                       disabled={isSubmitting || loading}
                     >
@@ -155,7 +156,7 @@ function ContactUs({ loading, onSubmit }) {
               </Formik>
             </div>
           </div>
-          <div className="md:w-6/12 md:bg-white bg-gray-200 ">
+          <div className="md:w-6/12 md:bg-brand bg-primary ">
             <div className="h-full to-left-bg-gradient flex  items-center justify-center lg:p-16 md:p-12 p-10">
               <iframe
                 className="min-h-[260px] pt-2 "

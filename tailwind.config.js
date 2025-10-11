@@ -9,12 +9,12 @@ module.exports = {
   theme: {
     extend: {
       colors: () => ({
-        brand: '#171616',
+        brand: '#161616',
         primary: '#97A4B1',
         secondary: '#F3F4F6',
         darkShade: '#8C8C8C',
         lightShade: '#FFFFFF',
-        accent: '#999999',
+        accent: '#5a4735',
       }),
       fontFamily: () => ({
         primary: 'Montserrat,sans-serif',

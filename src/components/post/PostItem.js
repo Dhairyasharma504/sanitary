@@ -15,7 +15,7 @@ function PostItem({ post }) {
   return (
     <div>
       <Link href={`/post/${post?.slug?.current}`}>
-        <article className="overflow-hidden rounded shadow-md md:mx-1 xl:mx-5 my-2 md:my-2 xl:my-4 group ">
+        <article className="overflow-hidden rounded shadow-md md:mx-1 xl:mx-5 my-2 md:my-2 xl:my-4 group border border-accent   ">
           {post?.image && (
             <SanityImage
               alt={post.title}
@@ -35,7 +35,7 @@ function PostItem({ post }) {
               </time>
             </div>
             <div className="group-hover:underline">
-              <Title>{truncateString(post?.title, 20)}</Title>
+              <Title textLight>{truncateString(post?.title, 20)}</Title>
             </div>{' '}
             <Description fontSecondary>
               {truncateString(post?.description, 74)}

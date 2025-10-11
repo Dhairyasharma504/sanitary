@@ -56,24 +56,24 @@ const cardData = [
 ];
 function Features() {
   return (
-    <div className="bg-secondary">
+    <div className="bg-black">
       <section className="container mx-auto px-4 md:py-16 py-12">
         <div className="mt-5">
           <div className="text-center pb-6 md:pb-8">
-            <Subtitle>What Makes Us Different</Subtitle>
+            <Subtitle hasTextWhite>What Makes Us Different</Subtitle>
           </div>
 
           <div className="grid grid-cols-1 gap-x-6 md:gap-x-9 md:grid-cols-2 xl:grid-cols-3">
             {cardData.map((item) => (
               <div
                 key={item.id}
-                className="block rounded-xl items-center px-3 py-6 bg-secondary"
+                className="block rounded-xl items-center px-3 py-6 bg-brand border border-accent m-2"
               >
                 <div className="flex gap-5 items-start">
                   <div className="w-1/5 h-full">{item.icon}</div>
                   <div className="w-4/5">
                     <div className="md:space-y-3 space-y-2">
-                      <Title smallText> {item.title}</Title>
+                      <Title textLight smallText> {item.title}</Title>
                       <Description fontSecondary>
                         {item.description}
                       </Description>

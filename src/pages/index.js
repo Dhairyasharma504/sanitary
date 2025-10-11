@@ -1,15 +1,14 @@
 import dynamic from 'next/dynamic';
 import React from 'react';
 import groq from 'groq';
-
 import ContactUs from '../components/contact/ContactUs';
-import Booking from '../components/home/Booking';
 import Brands from '../components/home/Brands';
 import Features from '../components/home/Features';
 import Product from '../components/home/Product';
 import Posts from '../components/post/Posts';
 import client, { siteSettingQuery } from '../utils/client';
 import Seo from '../components/global/Seo';
+import Categories from '../components/home/Categories';
 
 const Layout = dynamic(() => import('../components/global/Layout'), {
   ssr: false,
@@ -23,7 +22,8 @@ function IndexPage({ cars = [], blogs = [], siteSettings = {}, seoData }) {
     <Layout isHome data={siteSettings}>
       <Seo {...seoData} />
       {/* <Booking /> */}
-      <AboutUs data={siteSettings?.homeAbout} />
+      {/* <AboutUs data={siteSettings?.homeAbout} /> */}
+      <Categories />
       <Product products={cars} />
       <Posts blogs={blogs} />
       <Features />

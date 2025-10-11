@@ -10,7 +10,7 @@ function Layout({ isHome, heroBgImage, pageName, children, hideHero, data }) {
     <div className=" ">
       <Navbar />
       {!hideHero && (
-        <div className="pb-14 md:pb-20">
+        <div className="">
           {isHome ? (
             <HomeHero data={data?.homeHero} />
           ) : (

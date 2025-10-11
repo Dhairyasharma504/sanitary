@@ -4,7 +4,7 @@ import React from 'react';
 
 function Button({ children }) {
   return (
-    <div className="group relative inline-flex items-center overflow-hidden rounded bg-brand px-8 py-4 text-white">
+    <div className="group relative inline-flex items-center overflow-hidden rounded bg-transparent border border-accent px-8 py-4 text-accent font-semibold">
       <span className="absolute -end-full transition-all duration-700 group-hover:end-4">
         <svg
           className="h-5 w-5 rtl:rotate-180  delay-300 "

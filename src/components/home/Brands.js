@@ -61,9 +61,9 @@ function Brands({ brands }) {
   };
   // console.log('brands', brands);
   return (
-    <div className="container mx-auto px-4 md:px-16 xl:px-20 py-11 md:py-20 md:pb-20 pb-10">
+    <div className="container bg-brand mx-auto px-4 md:px-16 xl:px-20 py-11 md:py-20 md:pb-20 pb-10">
       <div className="text-center space-y-4 md:space-y-6">
-        <Subtitle>Our Brands</Subtitle>
+        <Subtitle hasTextWhite>Our Brands</Subtitle>
         <div className="md:p-9 xl:p-12 py-7 md:px-4 px-2 relative">
           <Slider {...settings} ref={sliderRef} className="py-4">
             {brands?.map((item) => (
@@ -82,12 +82,12 @@ function Brands({ brands }) {
           </Slider>
           <div className="group md:mx-0 absolute  flex  left-0 top-0 bottom-0">
             <button onClick={goPrev} type="button" aria-label="Left Arrow">
-              <AiOutlineLeft className="text-brand h-6 w-6 md:h-9 md:w-9 hover:text-primary" />
+              <AiOutlineLeft className="text-accent h-6 w-6 md:h-9 md:w-9 hover:text-primary" />
             </button>
           </div>
           <div className="group md:mx-0 absolute right-0 top-0 bottom-0  flex">
             <button onClick={goNext} type="button" aria-label="Right Arrow">
-              <AiOutlineRight className="text-brand h-6 w-6 md:h-9 md:w-9 hover:text-primary" />
+              <AiOutlineRight className="text-accent h-6 w-6 md:h-9 md:w-9 hover:text-primary" />
             </button>
           </div>
         </div>
