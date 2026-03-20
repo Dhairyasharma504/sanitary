@@ -7,7 +7,7 @@ import HomeHero from '../home/HomeHero';
 function Layout({ isHome, heroBgImage, pageName, children, hideHero, data }) {
   // console.log(data);
   return (
-    <div className=" ">
+    <div className=" overflow-hidden ">
       <Navbar />
       {!hideHero && (
         <div className="">

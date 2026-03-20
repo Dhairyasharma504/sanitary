@@ -160,7 +160,7 @@ function ContactUs({ loading, onSubmit }) {
             <div className="h-full to-left-bg-gradient flex  items-center justify-center lg:p-16 md:p-12 p-10">
               <iframe
                 className="min-h-[260px] pt-2 "
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3406.9649085426404!2d75.56450131447853!3d31.359947562185077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a507ba34a5b63%3A0xa164dcdad624cf27!2sLuxury%20Limo%20Land!5e0!3m2!1sen!2sin!4v1679553696818!5m2!1sen!2sin"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3407.372982538009!2d75.57323317507698!3d31.348685174293077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a5a594d22b88d%3A0x73a5f79cd6a9cdde!2sJagdambay%20Pipe%20Fitting%20Industries!5e0!3m2!1sen!2sin!4v1774022328470!5m2!1sen!2sin"
                 width="90%"
                 height="100%"
                 title="location"

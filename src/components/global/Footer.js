@@ -131,9 +131,7 @@ function Footer({ data }) {
                 </ul>
               </div>
             </div>
-          </divarray.forEach(element => {
-            
-          });
+          </div>
           <div className="mt-8 border-t bo text-lightShade pt-8  text-center ">
             <div className="sm:flex sm:justify-between text-center">
               <p className="text-xs  text-lightShade  mx-auto">

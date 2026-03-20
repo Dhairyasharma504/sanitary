@@ -16,8 +16,8 @@ function SimpleSlider() {
     pauseOnHover: true,
   };
   return (
-    <div className=" aspect-video  bg-brand ">
-      <div className="z-10 bg-black/10 absolute  aspect-video w-full " />
+    <div className="bg-brand overflow-hidden">
+      <div className="z-10 bg-black/50 absolute overflow-hidden  aspect-video w-full" />
       <div
         data-aos="fade-down"
         data-aos-duration="1000"
