@@ -33,7 +33,7 @@ function Footer({ data }) {
   ];
 
   return (
-    <div className="bg-[url('/images/vintage-car-rental3.jpg')]  bg-cover bg-center bg-no-repeat">
+    <div className="bg-red-700 bg-[url(https://www.astralbathware.com/wp-content/uploads/2023/08/homeSlide_1-e1662372187232-1.jpg)] bg-center bg-no-repeat bg-cover">
       <div className="py-10 bg-black/60">
         <div className=" container px-4 mx-auto ">
           <div className="grid md:grid-cols-2 grid-cols-1 gap-14 text-lightShade">
@@ -131,7 +131,9 @@ function Footer({ data }) {
                 </ul>
               </div>
             </div>
-          </div>
+          </divarray.forEach(element => {
+            
+          });
           <div className="mt-8 border-t bo text-lightShade pt-8  text-center ">
             <div className="sm:flex sm:justify-between text-center">
               <p className="text-xs  text-lightShade  mx-auto">
